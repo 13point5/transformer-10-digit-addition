@@ -1,0 +1,56 @@
+[
+  {
+    "step": 1,
+    "loss_ema": 0.7814749479293823,
+    "val_exact": 0.0015,
+    "val_carry_exact": 0.0015
+  },
+  {
+    "step": 500,
+    "loss_ema": 0.5392955255345216,
+    "val_exact": 0.037,
+    "val_carry_exact": 0.037
+  },
+  {
+    "step": 1000,
+    "loss_ema": 0.15776252270755564,
+    "val_exact": 0.5985,
+    "val_carry_exact": 0.5985
+  },
+  {
+    "step": 1500,
+    "loss_ema": 0.023186908253664252,
+    "val_exact": 0.9245,
+    "val_carry_exact": 0.9245
+  },
+  {
+    "step": 2000,
+    "loss_ema": 0.004348004542963993,
+    "val_exact": 0.9925,
+    "val_carry_exact": 0.9925
+  },
+  {
+    "step": 2500,
+    "loss_ema": 0.0021399892217178864,
+    "val_exact": 0.9955,
+    "val_carry_exact": 0.9955
+  },
+  {
+    "step": 3000,
+    "loss_ema": 0.0018803806290466204,
+    "val_exact": 0.9955,
+    "val_carry_exact": 0.9955
+  },
+  {
+    "step": 3500,
+    "loss_ema": 0.00113998329787259,
+    "val_exact": 0.994,
+    "val_carry_exact": 0.994
+  },
+  {
+    "step": 4000,
+    "loss_ema": 0.0012925814686127973,
+    "val_exact": 0.9955,
+    "val_carry_exact": 0.9955
+  }
+]

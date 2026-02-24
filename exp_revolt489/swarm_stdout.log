@@ -1,4 +1,0 @@
-[swarm] root=/Users/13point5/projects/transformer-10-digit-addition
-[swarm] workers=2 sleep_between_runs=20
-[swarm] stop by creating /Users/13point5/projects/transformer-10-digit-addition/exp_revolt489/STOP_SWARM
-[worker-1] starting swarm_fz_d7_f4_r5_w1_r0_20260224_014917 (mode=1 steps=26000 seed=2337 runner=exp_revolt489/run_experiment.py)

@@ -1,0 +1,32 @@
+[
+  {
+    "step": 1,
+    "loss_ema": 0.8078352808952332,
+    "val_exact": 0.0,
+    "val_carry_exact": 0.0
+  },
+  {
+    "step": 10,
+    "loss_ema": 0.8028263277460391,
+    "val_exact": 0.0,
+    "val_carry_exact": 0.0
+  },
+  {
+    "step": 20,
+    "loss_ema": 0.79782553713735,
+    "val_exact": 0.0,
+    "val_carry_exact": 0.0
+  },
+  {
+    "step": 30,
+    "loss_ema": 0.7921798357937861,
+    "val_exact": 0.0,
+    "val_carry_exact": 0.0
+  },
+  {
+    "step": 40,
+    "loss_ema": 0.7873898327913813,
+    "val_exact": 0.0,
+    "val_carry_exact": 0.0
+  }
+]
