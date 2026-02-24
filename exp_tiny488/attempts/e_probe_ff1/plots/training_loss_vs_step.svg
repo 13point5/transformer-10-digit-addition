@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="450.0" y="28" text-anchor="middle" font-size="20" font-family="monospace">Training Loss vs Step</text>
+<line x1="80" y1="55" x2="80" y2="450" stroke="#111" stroke-width="1.5"/>
+<line x1="80" y1="450" x2="870" y2="450" stroke="#111" stroke-width="1.5"/>
+<line x1="80.00" y1="450" x2="80.00" y2="456" stroke="#222"/>
+<text x="80.00" y="474" text-anchor="middle" font-size="12" font-family="monospace">1</text>
+<line x1="211.67" y1="450" x2="211.67" y2="456" stroke="#222"/>
+<text x="211.67" y="474" text-anchor="middle" font-size="12" font-family="monospace">1334</text>
+<line x1="343.33" y1="450" x2="343.33" y2="456" stroke="#222"/>
+<text x="343.33" y="474" text-anchor="middle" font-size="12" font-family="monospace">2667</text>
+<line x1="475.00" y1="450" x2="475.00" y2="456" stroke="#222"/>
+<text x="475.00" y="474" text-anchor="middle" font-size="12" font-family="monospace">4000</text>
+<line x1="606.67" y1="450" x2="606.67" y2="456" stroke="#222"/>
+<text x="606.67" y="474" text-anchor="middle" font-size="12" font-family="monospace">5334</text>
+<line x1="738.33" y1="450" x2="738.33" y2="456" stroke="#222"/>
+<text x="738.33" y="474" text-anchor="middle" font-size="12" font-family="monospace">6667</text>
+<line x1="870.00" y1="450" x2="870.00" y2="456" stroke="#222"/>
+<text x="870.00" y="474" text-anchor="middle" font-size="12" font-family="monospace">8000</text>
+<line x1="74" y1="55.00" x2="80" y2="55.00" stroke="#222"/>
+<text x="70" y="59.00" text-anchor="end" font-size="12" font-family="monospace">6.4143</text>
+<line x1="74" y1="120.83" x2="80" y2="120.83" stroke="#222"/>
+<text x="70" y="124.83" text-anchor="end" font-size="12" font-family="monospace">5.3580</text>
+<line x1="74" y1="186.67" x2="80" y2="186.67" stroke="#222"/>
+<text x="70" y="190.67" text-anchor="end" font-size="12" font-family="monospace">4.3018</text>
+<line x1="74" y1="252.50" x2="80" y2="252.50" stroke="#222"/>
+<text x="70" y="256.50" text-anchor="end" font-size="12" font-family="monospace">3.2455</text>
+<line x1="74" y1="318.33" x2="80" y2="318.33" stroke="#222"/>
+<text x="70" y="322.33" text-anchor="end" font-size="12" font-family="monospace">2.1893</text>
+<line x1="74" y1="384.17" x2="80" y2="384.17" stroke="#222"/>
+<text x="70" y="388.17" text-anchor="end" font-size="12" font-family="monospace">1.1331</text>
+<line x1="74" y1="450.00" x2="80" y2="450.00" stroke="#222"/>
+<text x="70" y="454.00" text-anchor="end" font-size="12" font-family="monospace">0.0768</text>
+<polyline points="80.00,55.00 104.59,263.00 129.28,283.63 153.97,348.00 178.66,413.30 203.35,427.74 228.04,435.70 252.74,440.18 277.43,444.00 302.12,445.60 326.81,446.56 351.50,447.16 376.19,447.63 400.88,447.96 425.57,448.30 450.26,448.52 474.95,448.74 499.64,448.96 524.33,449.14 549.02,449.23 573.71,449.41 598.40,449.48 623.09,449.58 647.78,449.67 672.48,449.73 697.17,449.81 721.86,449.84 746.55,449.89 771.24,449.92 795.93,449.91 820.62,449.93 845.31,450.00 870.00,449.97" fill="none" stroke="#0a66c2" stroke-width="2"/>
+<text x="475.00" y="502" text-anchor="middle" font-size="14" font-family="monospace">Step</text>
+<text x="22" y="252.50" transform="rotate(-90, 22, 252.50)" text-anchor="middle" font-size="14" font-family="monospace">Cross-Entropy Loss</text>
+</svg>

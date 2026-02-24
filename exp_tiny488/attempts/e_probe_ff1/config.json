@@ -1,0 +1,22 @@
+{
+  "attempt_name": "e_probe_ff1",
+  "batch_size": 2048,
+  "curriculum": "none",
+  "d_model": 8,
+  "device": "auto",
+  "eval_interval": 250,
+  "ff_dim": 1,
+  "lr": 0.004,
+  "min_steps_before_early_stop": 4000,
+  "n_heads": 1,
+  "n_layers": 1,
+  "steps": 8000,
+  "target_val_exact": 0.9,
+  "test_seed": 9091,
+  "test_size": 10000,
+  "train_seed": 1337,
+  "val_seed": 2027,
+  "val_size": 2000,
+  "warmup_steps": 400,
+  "weight_decay": 0.01
+}
