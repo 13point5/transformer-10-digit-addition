@@ -1,0 +1,2 @@
+[swarm_mr_d8_f1_r3_w2_r0_20260224_014642] step=1/2000 loss_ema=5.585425 val_exact=0.0000% active_digits=10
+[swarm_mr_d8_f1_r3_w2_r0_20260224_014642] step=500/2000 loss_ema=2.803145 val_exact=0.0000% active_digits=10

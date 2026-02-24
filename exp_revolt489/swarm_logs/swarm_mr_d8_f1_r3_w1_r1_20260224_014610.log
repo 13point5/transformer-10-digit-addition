@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/13point5/projects/transformer-10-digit-addition/exp_revolt489/run_mirror_recurrent.py", line 780, in <module>
+    main()
+  File "/Users/13point5/projects/transformer-10-digit-addition/exp_revolt489/run_mirror_recurrent.py", line 773, in main
+    result = run_attempt(cfg, exp_dir)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/13point5/projects/transformer-10-digit-addition/exp_revolt489/run_mirror_recurrent.py", line 615, in run_attempt
+    state = torch.load(best_ckpt, map_location=device)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/13point5/projects/transformer-10-digit-addition/.venv/lib/python3.11/site-packages/torch/serialization.py", line 1500, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/13point5/projects/transformer-10-digit-addition/.venv/lib/python3.11/site-packages/torch/serialization.py", line 768, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/13point5/projects/transformer-10-digit-addition/.venv/lib/python3.11/site-packages/torch/serialization.py", line 749, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'exp_revolt489/attempts/swarm_mr_d8_f1_r3_w1_r1_20260224_014610/checkpoints/best.pt'

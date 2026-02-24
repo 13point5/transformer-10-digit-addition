@@ -1,0 +1,22 @@
+{
+  "attempt_name": "swarm_fz_d7_f4_r5_w1_r0_20260224_014917",
+  "batch_size": 2048,
+  "curriculum": "none",
+  "d_model": 7,
+  "device": "auto",
+  "eval_interval": 1000,
+  "ff_dim": 4,
+  "lr": 0.0036,
+  "min_steps_before_early_stop": 10000,
+  "n_heads": 1,
+  "recur_steps": 5,
+  "steps": 26000,
+  "target_val_exact": 0.996,
+  "test_seed": 9091,
+  "test_size": 10000,
+  "train_seed": 2337,
+  "val_seed": 2027,
+  "val_size": 2000,
+  "warmup_steps": 1400,
+  "weight_decay": 0.01
+}
