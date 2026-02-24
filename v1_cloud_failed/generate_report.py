@@ -1,7 +1,8 @@
 import json
 from pathlib import Path
 
-results_dir = Path('experiments/tiny_addition/results')
+base_dir = Path(__file__).resolve().parent
+results_dir = base_dir / 'results'
 summary = json.loads((results_dir / 'attempt_summary.json').read_text())
 
 rows = []
@@ -70,5 +71,5 @@ html = f"""
 </html>
 """
 
-Path('experiments/tiny_addition/report.html').write_text(html)
+Path(base_dir / 'report.html').write_text(html)
 print('wrote report')

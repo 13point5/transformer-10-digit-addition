@@ -193,7 +193,7 @@ def train_attempt(attempt: Attempt, train_pairs, val_pairs, out_dir: Path):
 
 
 def main():
-    out_dir = Path("experiments/tiny_addition/results")
+    out_dir = Path(__file__).resolve().parent / "results"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     rng_train = random.Random(123)
